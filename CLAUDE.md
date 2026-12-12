@@ -23,6 +23,6 @@ Public: GitHub `kirodubes/kiro-plank-themes` → recipe `~/KIRO-PKG-BUILD-APPS/k
 
 ## Checks before a commit
 
-- Validate every theme file against plank-reloaded's Default theme (keys, sections, value formats).
-- `grep -rliE 'arco[l]inux' .` must be empty.
+- `python3 tests/check_themes.py` must say `0 with problems`: every theme file against plank-reloaded's Default theme
+  (sections, keys, colour/number/true-false values), no `#` at the start of a name, no `*~` backups, no former distro name.
 - Spott and Mirabilis Dark - Mac unchanged (`git diff` shows nothing in them).

@@ -24,5 +24,8 @@
   `#Electro - …` and six `#Window-…` themes without the `#`, so they sort with the rest. A dock that was set to one
   of the old names shows Plank's default theme until the theme is picked again.
 
+- `tests/check_themes.py`: the plank-reloaded check as a script (reference keys built in, exit 1 on a problem);
+  200 themes, 0 problems.
+
 ### Files Modified
 - `usr/share/plank/themes/` (200 themes), README.md, CHANGELOG.md, CLAUDE.md, LICENSE, setup.sh, up.sh, .gitignore
