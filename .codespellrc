@@ -1,0 +1,3 @@
+[codespell]
+# ND = "No Derivatives" in the Creative Commons licence text of two themes
+ignore-words-list = nd
