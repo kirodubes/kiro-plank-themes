@@ -20,5 +20,9 @@
 - Tested on the kirotux-xfce QEMU VM with plank-reloaded-git 0.11.179: Camilaes, DarkPanel, Froyo,
   ElementaryPantheon (reworked), Kiro, Glassient Prime and cyberpunkteal render.
 
+- Later the same day (Erik: "some themes start with a # so they come first can we remove the #"): renamed the six
+  `#Electro - …` and six `#Window-…` themes without the `#`, so they sort with the rest. A dock that was set to one
+  of the old names shows Plank's default theme until the theme is picked again.
+
 ### Files Modified
 - `usr/share/plank/themes/` (200 themes), README.md, CHANGELOG.md, CLAUDE.md, LICENSE, setup.sh, up.sh, .gitignore

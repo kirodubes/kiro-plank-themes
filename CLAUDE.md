@@ -13,6 +13,8 @@ Public: GitHub `kirodubes/kiro-plank-themes` → recipe `~/KIRO-PKG-BUILD-APPS/k
   part 0–255; numbers with a leading digit (`0.5`, not `.5`). The pre-0.10 `[PlankDrawing*]` names are ignored by
   plank-reloaded: a theme using them shows as the plain default.
 - **Keep theme folder names**: users' dock settings store the name; renaming one silently resets their dock.
+  Exception 2026-12-12 (Erik): the leading `#` was dropped from the 12 `#Electro - …` / `#Window-…` themes so they
+  no longer sort first; a dock set to one of them falls back to Plank's default once.
 - **Never use the name of Erik's former distro** (Arco…) in names, files or text (Erik, 2026-12-12); its old
   theme is now `Kiro`.
 - **Spott and Mirabilis Dark - Mac are CC BY-NC-ND**: shipped exactly as received, never edited (no derivatives),
